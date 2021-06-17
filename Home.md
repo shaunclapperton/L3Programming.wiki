@@ -1,0 +1,6 @@
+How to play
+How to win
+How to lose
+Controls
+Goal
+Levels
