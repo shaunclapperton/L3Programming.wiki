@@ -5,3 +5,4 @@
 * Controls- the side arrow keys move the player left and right
 * Goal- to get as high a score as possible by staying in as long as possible
 * Levels- there are no levels.
+* 
